@@ -18,3 +18,9 @@ The earlier integration PRs are not replayed wholesale. This change addresses th
 ## Existing dependency audit failure and patch
 
 The first PR CI run stopped on two React Router advisories in the retained 7.18.4 dependency. The candidate updates react-router-dom/react-router to 7.18.8 and its set-cookie-parser dependency to 2.7.3. The production audit now reports zero advisories. The threshold and workflow remain unchanged. References: [route-manifest advisory](https://github.com/advisories/GHSA-2rq8-3rm6-2w8f) and [deserialization advisory](https://github.com/advisories/GHSA-qhgm-jj2j-75wj). The patched candidate is revalidated with Node 22.23.2/npm 10.9.8, matching CI. The provider preview currently requires Vercel sign-in; an HTTP 200 from that login page is not portal verification.
+
+## Full development-tool audit
+
+The separate full audit also found 2 critical, 2 high and 9 moderate dependency entries in development tooling. Compatible lockfile remediation updates the affected compiler, parser, lint and process packages. The Storybook docgen plugin still constrained glob to the affected 13.x line, so an override scoped to `@joshwooding/vite-plugin-react-docgen-typescript` selects glob 14.0.6. Its `globSync` consumer is exercised by the complete Storybook production build. Remove the override when the upstream plugin accepts a patched dependency itself.
+
+The final full audit reports zero advisories. All 397 application tests, 99 Node contract tests, 12 toolchain tests, lint, both TypeScript configurations and the Storybook build pass on Node 22.23.2/npm 10.9.8. No force upgrade, audit threshold change, test skip or workflow weakening was used. Local production configuration is still absent, and provider/live acceptance remains separate.
