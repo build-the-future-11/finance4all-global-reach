@@ -14,3 +14,7 @@ Local validation on 26 December 2026:
 - These local checks do not certify provider configuration, live authentication, application forms, RLS, database backup/restore or production deployment. CI and the provider preview must validate the exact committed candidate.
 
 The earlier integration PRs are not replayed wholesale. This change addresses the remaining current IYERN behavior in isolation.
+
+## Existing dependency audit failure and patch
+
+The first PR CI run stopped on two React Router advisories in the retained 7.18.4 dependency. The candidate updates react-router-dom/react-router to 7.18.8 and its set-cookie-parser dependency to 2.7.3. The production audit now reports zero advisories. The threshold and workflow remain unchanged. References: [route-manifest advisory](https://github.com/advisories/GHSA-2rq8-3rm6-2w8f) and [deserialization advisory](https://github.com/advisories/GHSA-qhgm-jj2j-75wj). The patched candidate is revalidated with Node 22.23.2/npm 10.9.8, matching CI. The provider preview currently requires Vercel sign-in; an HTTP 200 from that login page is not portal verification.
