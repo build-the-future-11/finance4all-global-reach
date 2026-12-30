@@ -1,0 +1,1844 @@
+{
+  "updated": "2026-12-26",
+  "researchRecords": 88,
+  "programRecords": 48,
+  "records": [
+    {
+      "id": "research:frem",
+      "title": "FREM",
+      "summary": "Can episodic memory improve financial forecasts and allocation decisions?",
+      "status": "Development results",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/frem",
+      "tags": [
+        "Forecasting",
+        "Memory",
+        "Baselines"
+      ]
+    },
+    {
+      "id": "research:market-data-integrity",
+      "title": "Market Data Integrity Toolkit",
+      "summary": "Can a reproducible checker identify financial data faults before analysis begins?",
+      "status": "Software prototype",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/market-data-integrity",
+      "tags": [
+        "Data quality",
+        "Timestamps",
+        "Reproducibility"
+      ]
+    },
+    {
+      "id": "research:fi-jepa",
+      "title": "FI-JEPA / FinanceJEPA",
+      "summary": "Do learned financial representations add information beyond strong simple baselines?",
+      "status": "Development results",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/fi-jepa",
+      "tags": [
+        "Representation learning",
+        "Synthetic development",
+        "JEPA"
+      ]
+    },
+    {
+      "id": "research:qf-01-calm-trade",
+      "title": "CALM-Trade",
+      "summary": "Trading abstention from return uncertainty and uncertain costs?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-01-calm-trade",
+      "tags": [
+        "Quant proposal",
+        "QF-01",
+        "Trading"
+      ]
+    },
+    {
+      "id": "research:qf-25-chrono-cert",
+      "title": "CHRONO-Cert",
+      "summary": "Timestamp lineage as a compositional leakage certificate?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-25-chrono-cert",
+      "tags": [
+        "Quant proposal",
+        "QF-25",
+        "Timestamp"
+      ]
+    },
+    {
+      "id": "research:budget-fwer",
+      "title": "BUDGET-FWER",
+      "summary": "Dependence-aware researcher-budget stress test for financial backtests?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/budget-fwer",
+      "tags": [
+        "Quant proposal",
+        "F4A-15",
+        "Dependence-aware"
+      ]
+    },
+    {
+      "id": "research:realitycheck",
+      "title": "RealityCheck",
+      "summary": "Which quantitative strategies survive realistic assumptions and rigorous validation?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/realitycheck",
+      "tags": [
+        "Leakage",
+        "Robustness",
+        "Backtesting"
+      ]
+    },
+    {
+      "id": "research:causal-finance",
+      "title": "Causal Finance",
+      "summary": "Which financial relationships remain credible under a defensible causal design?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/causal-finance",
+      "tags": [
+        "Event studies",
+        "Identification",
+        "Counterfactuals"
+      ]
+    },
+    {
+      "id": "research:macrocast",
+      "title": "MacroCast",
+      "summary": "How accurately can economic variables be forecast with information available at the time?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Macro & monetary economics",
+      "href": "/research/projects/macrocast",
+      "tags": [
+        "Forecasting",
+        "Macroeconomics",
+        "Data vintages"
+      ]
+    },
+    {
+      "id": "research:market-frictions",
+      "title": "Market Frictions",
+      "summary": "How much apparent performance disappears under realistic trading frictions?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/market-frictions",
+      "tags": [
+        "Transaction costs",
+        "Slippage",
+        "Liquidity"
+      ]
+    },
+    {
+      "id": "research:capitallab",
+      "title": "CapitalLab",
+      "summary": "Which assumptions explain variation in modeled leveraged-buyout returns?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Corporate & private markets",
+      "href": "/research/projects/capitallab",
+      "tags": [
+        "Capital allocation",
+        "Valuation",
+        "Scenario analysis"
+      ]
+    },
+    {
+      "id": "research:finml-benchmark",
+      "title": "FinML Benchmark",
+      "summary": "How much financial machine-learning performance survives temporal and distributional evaluation?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/finml-benchmark",
+      "tags": [
+        "Benchmarking",
+        "Chronological evaluation"
+      ]
+    },
+    {
+      "id": "research:finance-meta-global",
+      "title": "FinanceMeta Global evidence workspace",
+      "summary": "How can research questions, methods, and claims stay connected to inspectable evidence?",
+      "status": "Repository available",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/finance-meta-global",
+      "tags": [
+        "economics",
+        "registry",
+        "open methods"
+      ]
+    },
+    {
+      "id": "research:eigen-jepa",
+      "title": "Eigen-JEPA: market geometry and regimes",
+      "summary": "What can covariance structure and changing eigenspaces tell us about financial market regimes?",
+      "status": "Repository available",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/eigen-jepa",
+      "tags": [
+        "JEPA",
+        "covariance",
+        "market regimes"
+      ]
+    },
+    {
+      "id": "research:eigenfinance",
+      "title": "Eigen-Finance",
+      "summary": "What can spectral structure contribute to portfolio evaluation?",
+      "status": "Archived",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/eigenfinance",
+      "tags": [
+        "Portfolio methods",
+        "Spectral structure"
+      ]
+    },
+    {
+      "id": "research:lgwm",
+      "title": "LGWM: Liquidation Graph World Models",
+      "summary": "How do leverage, liquidity and liquidation links propagate financial stress?",
+      "status": "Paused",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/lgwm",
+      "tags": [
+        "Networks",
+        "Liquidity",
+        "Stress testing"
+      ]
+    },
+    {
+      "id": "research:finimmunity",
+      "title": "Finimmunity: financial resilience and recovery",
+      "summary": "How do markets respond to shocks, recover, and develop persistent feedback loops?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/finimmunity",
+      "tags": [
+        "market shocks",
+        "recovery",
+        "feedback loops"
+      ]
+    },
+    {
+      "id": "research:iy-ern",
+      "title": "Iy-ERN economics research network",
+      "summary": "How can an economics research network make preprints and review status easier to inspect?",
+      "status": "Repository available",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/iy-ern",
+      "tags": [
+        "economics",
+        "preprints",
+        "publishing"
+      ]
+    },
+    {
+      "id": "research:portal",
+      "title": "Finance for All member platform",
+      "summary": "How can learning, research participation, and community work share a useful member platform?",
+      "status": "Repository available",
+      "collection": "Research & tools",
+      "topic": "Behavioral & household finance",
+      "href": "/research/projects/portal",
+      "tags": [
+        "education",
+        "community",
+        "open source"
+      ]
+    },
+    {
+      "id": "research:inflation-observatory",
+      "title": "Student cost-of-living observatory",
+      "summary": "How do transparent student price baskets compare with official inflation measures?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Macro & monetary economics",
+      "href": "/research/projects/inflation-observatory",
+      "tags": [
+        "inflation",
+        "index numbers",
+        "public data"
+      ]
+    },
+    {
+      "id": "research:digital-payments-access",
+      "title": "Digital payments, access, and reliability atlas",
+      "summary": "When does payment adoption translate into reliable, safe, and meaningful financial access?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/digital-payments-access",
+      "tags": [
+        "UPI",
+        "inclusion",
+        "consumer protection"
+      ]
+    },
+    {
+      "id": "research:youth-expectations-panel",
+      "title": "Youth economic expectations panel",
+      "summary": "How do young people describe their economic expectations, and what can a careful sample establish?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Behavioral & household finance",
+      "href": "/research/projects/youth-expectations-panel",
+      "tags": [
+        "survey",
+        "expectations",
+        "labour market"
+      ]
+    },
+    {
+      "id": "research:public-company-lab",
+      "title": "Open company and sector research lab",
+      "summary": "How can source-led company analysis make valuation assumptions and falsifiers explicit?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Corporate & private markets",
+      "href": "/research/projects/public-company-lab",
+      "tags": [
+        "filings",
+        "valuation",
+        "scenario analysis"
+      ]
+    },
+    {
+      "id": "research:causal-alpha",
+      "title": "CAUSAL-ALPHA",
+      "summary": "Which predictive signals survive a credible causal and temporal evaluation?",
+      "status": "Development results",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/causal-alpha",
+      "tags": [
+        "Causal inference",
+        "Predictive signals"
+      ]
+    },
+    {
+      "id": "research:meta-apen",
+      "title": "META-APEN",
+      "summary": "How might adaptive episodic prediction represent changing financial systems?",
+      "status": "Scope unverified",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/meta-apen",
+      "tags": [
+        "Adaptive prediction",
+        "Memory"
+      ]
+    },
+    {
+      "id": "research:financebench",
+      "title": "FinanceBench",
+      "summary": "How should financial models be compared under a common evaluation contract?",
+      "status": "Scope unverified",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/financebench",
+      "tags": [
+        "Benchmarking",
+        "Evaluation design"
+      ]
+    },
+    {
+      "id": "research:volatility-forecasting",
+      "title": "Volatility Forecasting",
+      "summary": "Can a simple model improve five-day S&P 500 realized-volatility forecasts?",
+      "status": "Scope unverified",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/volatility-forecasting",
+      "tags": [
+        "Volatility",
+        "Linear models",
+        "Baselines"
+      ]
+    },
+    {
+      "id": "research:regime-shift-detection",
+      "title": "Regime Shift Detection",
+      "summary": "Which changes in financial time series indicate a regime shift?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/regime-shift-detection",
+      "tags": [
+        "Regimes",
+        "Structural breaks"
+      ]
+    },
+    {
+      "id": "research:bayesian-strategy-selection",
+      "title": "Bayesian Strategy Selection",
+      "summary": "How should uncertainty affect the selection and evaluation of financial strategies?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/bayesian-strategy-selection",
+      "tags": [
+        "Bayesian methods",
+        "Uncertainty"
+      ]
+    },
+    {
+      "id": "research:financial-anomaly-detection",
+      "title": "Financial Anomaly Detection",
+      "summary": "Which financial observations warrant closer investigation as potential anomalies?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/financial-anomaly-detection",
+      "tags": [
+        "Anomaly detection",
+        "Statistical learning"
+      ]
+    },
+    {
+      "id": "research:stochastic-financial-models",
+      "title": "Stochastic Financial Models",
+      "summary": "Where do stochastic financial models fit observed data, and where do they fail?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/stochastic-financial-models",
+      "tags": [
+        "Stochastic models",
+        "Empirical evaluation"
+      ]
+    },
+    {
+      "id": "research:market-microstructure",
+      "title": "Market Microstructure",
+      "summary": "How do order flow, spreads and liquidity shape market behavior?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/market-microstructure",
+      "tags": [
+        "Order books",
+        "Liquidity",
+        "Market structure"
+      ]
+    },
+    {
+      "id": "research:behavioral-finance",
+      "title": "Behavioral Finance",
+      "summary": "How do beliefs and cognitive biases shape financial decisions?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Behavioral & household finance",
+      "href": "/research/projects/behavioral-finance",
+      "tags": [
+        "Decision-making",
+        "Behavioral economics"
+      ]
+    },
+    {
+      "id": "research:financial-inclusion-research",
+      "title": "Financial Inclusion Research",
+      "summary": "What enables meaningful access to financial services?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Behavioral & household finance",
+      "href": "/research/projects/financial-inclusion-research",
+      "tags": [
+        "Financial access",
+        "Inequality"
+      ]
+    },
+    {
+      "id": "research:european-financial-opportunity-atlas",
+      "title": "European Financial Opportunity Atlas",
+      "summary": "How can comparable data describe financial opportunities across Europe?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/european-financial-opportunity-atlas",
+      "tags": [
+        "Financial access",
+        "Europe",
+        "Public data"
+      ]
+    },
+    {
+      "id": "research:transaction-cost-aware-backtesting",
+      "title": "Transaction-Cost-Aware Backtesting",
+      "summary": "Which backtest conclusions survive realistic execution costs?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/transaction-cost-aware-backtesting",
+      "tags": [
+        "Backtesting",
+        "Trading costs",
+        "Execution"
+      ]
+    },
+    {
+      "id": "research:portfolio-optimization",
+      "title": "Portfolio Optimization",
+      "summary": "How do allocation methods trade off diversification, risk and implementation constraints?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/portfolio-optimization",
+      "tags": [
+        "Allocation",
+        "Diversification",
+        "Risk"
+      ]
+    },
+    {
+      "id": "research:financial-literacy-impact",
+      "title": "Financial Literacy Impact Research",
+      "summary": "What evidence would establish whether a financial-literacy intervention helps learners?",
+      "status": "Research direction",
+      "collection": "Research & tools",
+      "topic": "Behavioral & household finance",
+      "href": "/research/projects/financial-literacy-impact",
+      "tags": [
+        "Education",
+        "Impact evaluation",
+        "Study design"
+      ]
+    },
+    {
+      "id": "research:qf-02-mind-factor",
+      "title": "MIND-Factor",
+      "summary": "Missingness-aware dynamic factors under informative data gaps?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/qf-02-mind-factor",
+      "tags": [
+        "Quant proposal",
+        "QF-02",
+        "Missingness-aware"
+      ]
+    },
+    {
+      "id": "research:qf-03-stable-cov",
+      "title": "STABLE-Cov",
+      "summary": "Covariance shrinkage selected for portfolio stability?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-03-stable-cov",
+      "tags": [
+        "Quant proposal",
+        "QF-03",
+        "Covariance"
+      ]
+    },
+    {
+      "id": "research:qf-04-harmony-vol",
+      "title": "HARMONY-Vol",
+      "summary": "Coherent volatility forecasts across nested horizons?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-04-harmony-vol",
+      "tags": [
+        "Quant proposal",
+        "QF-04",
+        "Coherent"
+      ]
+    },
+    {
+      "id": "research:qf-05-marginal-stress",
+      "title": "MARGINAL-Stress",
+      "summary": "Stress testing dependence while preserving marginal risk?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-05-marginal-stress",
+      "tags": [
+        "Quant proposal",
+        "QF-05",
+        "Stress"
+      ]
+    },
+    {
+      "id": "research:qf-06-turn-tree",
+      "title": "TURN-Tree",
+      "summary": "Rebalancing allocation trees with local turnover budgets?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-06-turn-tree",
+      "tags": [
+        "Quant proposal",
+        "QF-06",
+        "Rebalancing"
+      ]
+    },
+    {
+      "id": "research:qf-07-clock-lag",
+      "title": "CLOCK-Lag",
+      "summary": "Separating asynchronous sampling from true lead–lag effects?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-07-clock-lag",
+      "tags": [
+        "Quant proposal",
+        "QF-07",
+        "Separating"
+      ]
+    },
+    {
+      "id": "research:qf-08-curve-exec",
+      "title": "CURVE-Exec",
+      "summary": "Robust execution when impact curvature is misspecified?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-08-curve-exec",
+      "tags": [
+        "Quant proposal",
+        "QF-08",
+        "Robust"
+      ]
+    },
+    {
+      "id": "research:qf-09-regime-excite",
+      "title": "REGIME-Excite",
+      "summary": "Distinguishing self-excitation from unobserved activity regimes?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-09-regime-excite",
+      "tags": [
+        "Quant proposal",
+        "QF-09",
+        "Distinguishing"
+      ]
+    },
+    {
+      "id": "research:qf-10-rift-impact",
+      "title": "RIFT-Impact",
+      "summary": "Identifying market impact with randomized synthetic order perturbations?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-10-rift-impact",
+      "tags": [
+        "Quant proposal",
+        "QF-10",
+        "Identifying"
+      ]
+    },
+    {
+      "id": "research:qf-11-tick-invariant",
+      "title": "TICK-Invariant",
+      "summary": "Order-book representations invariant to price-unit changes?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-11-tick-invariant",
+      "tags": [
+        "Quant proposal",
+        "QF-11",
+        "Order-book"
+      ]
+    },
+    {
+      "id": "research:qf-12-rare-weight",
+      "title": "RARE-Weight",
+      "summary": "Rare-crash scenario coverage with explicit importance weights?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/qf-12-rare-weight",
+      "tags": [
+        "Quant proposal",
+        "QF-12",
+        "Rare-crash"
+      ]
+    },
+    {
+      "id": "research:qf-13-switch-band",
+      "title": "SWITCH-Band",
+      "summary": "Hysteresis for allocations under uncertain regime changes?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-13-switch-band",
+      "tags": [
+        "Quant proposal",
+        "QF-13",
+        "Hysteresis"
+      ]
+    },
+    {
+      "id": "research:qf-14-filter-risk",
+      "title": "FILTER-Risk",
+      "summary": "Propagating covariance-filter uncertainty into risk budgets?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-14-filter-risk",
+      "tags": [
+        "Quant proposal",
+        "QF-14",
+        "Propagating"
+      ]
+    },
+    {
+      "id": "research:qf-15-vintage-now",
+      "title": "VINTAGE-Now",
+      "summary": "Macro nowcasting with uncertainty about data revisions?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Macro & monetary economics",
+      "href": "/research/projects/qf-15-vintage-now",
+      "tags": [
+        "Quant proposal",
+        "QF-15",
+        "Macro"
+      ]
+    },
+    {
+      "id": "research:qf-16-arb-repair",
+      "title": "ARB-Repair",
+      "summary": "Minimal option-price repair with uncertainty-weighted arbitrage constraints?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-16-arb-repair",
+      "tags": [
+        "Quant proposal",
+        "QF-16",
+        "Minimal"
+      ]
+    },
+    {
+      "id": "research:qf-17-strike-id",
+      "title": "STRIKE-ID",
+      "summary": "Adaptive strike selection for identifiable volatility surfaces?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-17-strike-id",
+      "tags": [
+        "Quant proposal",
+        "QF-17",
+        "Adaptive"
+      ]
+    },
+    {
+      "id": "research:qf-18-price-envelope",
+      "title": "PRICE-Envelope",
+      "summary": "Volatility surrogates that preserve price uncertainty?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-18-price-envelope",
+      "tags": [
+        "Quant proposal",
+        "QF-18",
+        "Volatility"
+      ]
+    },
+    {
+      "id": "research:qf-19-spectral-residual",
+      "title": "SPECTRAL-Residual",
+      "summary": "Testing incremental financial information in spectral reservoir residuals?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/qf-19-spectral-residual",
+      "tags": [
+        "Quant proposal",
+        "QF-19",
+        "Testing"
+      ]
+    },
+    {
+      "id": "research:qf-20-latent-track",
+      "title": "LATENT-Track",
+      "summary": "Index tracking with delayed constituent information?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-20-latent-track",
+      "tags": [
+        "Quant proposal",
+        "QF-20",
+        "Index"
+      ]
+    },
+    {
+      "id": "research:qf-21-delay-net",
+      "title": "DELAY-Net",
+      "summary": "Forecasting with uncertainty over cross-asset delays?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-21-delay-net",
+      "tags": [
+        "Quant proposal",
+        "QF-21",
+        "Forecasting"
+      ]
+    },
+    {
+      "id": "research:qf-22-censor-vol",
+      "title": "CENSOR-Vol",
+      "summary": "Volatility estimation when small trades are censored?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-22-censor-vol",
+      "tags": [
+        "Quant proposal",
+        "QF-22",
+        "Volatility"
+      ]
+    },
+    {
+      "id": "research:qf-23-stress-pool",
+      "title": "STRESS-Pool",
+      "summary": "Conditional covariance estimates from scarce stress observations?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-23-stress-pool",
+      "tags": [
+        "Quant proposal",
+        "QF-23",
+        "Conditional"
+      ]
+    },
+    {
+      "id": "research:qf-24-outage-alloc",
+      "title": "OUTAGE-Alloc",
+      "summary": "Allocation under correlated market-data outages?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-24-outage-alloc",
+      "tags": [
+        "Quant proposal",
+        "QF-24",
+        "Allocation"
+      ]
+    },
+    {
+      "id": "research:qf-26-select-test",
+      "title": "SELECT-Test",
+      "summary": "Selection-adjusted evidence for dependent strategy families?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-26-select-test",
+      "tags": [
+        "Quant proposal",
+        "QF-26",
+        "Selection-adjusted"
+      ]
+    },
+    {
+      "id": "research:qf-27-overlap-info",
+      "title": "OVERLAP-Info",
+      "summary": "Effective information in overlapping financial labels?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-27-overlap-info",
+      "tags": [
+        "Quant proposal",
+        "QF-27",
+        "Effective"
+      ]
+    },
+    {
+      "id": "research:qf-28-cost-bounds",
+      "title": "COST-Bounds",
+      "summary": "Partially identified performance under uncertain trading costs?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-28-cost-bounds",
+      "tags": [
+        "Quant proposal",
+        "QF-28",
+        "Partially"
+      ]
+    },
+    {
+      "id": "research:qf-29-revision-bias",
+      "title": "REVISION-Bias",
+      "summary": "Decomposing revision-induced forecast optimism?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-29-revision-bias",
+      "tags": [
+        "Quant proposal",
+        "QF-29",
+        "Decomposing"
+      ]
+    },
+    {
+      "id": "research:qf-30-budget-walk",
+      "title": "BUDGET-Walk",
+      "summary": "Nested walk-forward model selection under finite research budgets?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-30-budget-walk",
+      "tags": [
+        "Quant proposal",
+        "QF-30",
+        "Nested"
+      ]
+    },
+    {
+      "id": "research:qf-31-e-finance",
+      "title": "E-Finance",
+      "summary": "Sequential evidence for bounded financial research claims?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-31-e-finance",
+      "tags": [
+        "Quant proposal",
+        "QF-31",
+        "Sequential"
+      ]
+    },
+    {
+      "id": "research:qf-32-family-promote",
+      "title": "FAMILY-Promote",
+      "summary": "Promotion rules for families of related strategies?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-32-family-promote",
+      "tags": [
+        "Quant proposal",
+        "QF-32",
+        "Promotion"
+      ]
+    },
+    {
+      "id": "research:qf-33-shift-atlas",
+      "title": "SHIFT-Atlas",
+      "summary": "A mechanism-labelled benchmark for financial regime shifts?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/qf-33-shift-atlas",
+      "tags": [
+        "Quant proposal",
+        "QF-33",
+        "A"
+      ]
+    },
+    {
+      "id": "research:qf-34-support-ope",
+      "title": "SUPPORT-OPE",
+      "summary": "Support-aware offline evaluation of execution policies?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-34-support-ope",
+      "tags": [
+        "Quant proposal",
+        "QF-34",
+        "Support-aware"
+      ]
+    },
+    {
+      "id": "research:qf-35-discern-compute",
+      "title": "DISCERN-Compute",
+      "summary": "Allocating research compute to discriminating financial experiments?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/qf-35-discern-compute",
+      "tags": [
+        "Quant proposal",
+        "QF-35",
+        "Allocating"
+      ]
+    },
+    {
+      "id": "research:qf-36-error-pool",
+      "title": "ERROR-Pool",
+      "summary": "Pooling forecast signals by error dependence rather than raw correlation?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/qf-36-error-pool",
+      "tags": [
+        "Quant proposal",
+        "QF-36",
+        "Pooling"
+      ]
+    },
+    {
+      "id": "research:qf-37-thresh-cal",
+      "title": "THRESH-Cal",
+      "summary": "Calibration targeted to portfolio decision thresholds?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-37-thresh-cal",
+      "tags": [
+        "Quant proposal",
+        "QF-37",
+        "Calibration"
+      ]
+    },
+    {
+      "id": "research:qf-38-exit-bounds",
+      "title": "EXIT-Bounds",
+      "summary": "Bounds on survivorship bias from partially observed asset exits?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-38-exit-bounds",
+      "tags": [
+        "Quant proposal",
+        "QF-38",
+        "Bounds"
+      ]
+    },
+    {
+      "id": "research:qf-39-anticipate-event",
+      "title": "ANTICIPATE-Event",
+      "summary": "Event-study identification under anticipation and overlapping announcements?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-39-anticipate-event",
+      "tags": [
+        "Quant proposal",
+        "QF-39",
+        "Event-study"
+      ]
+    },
+    {
+      "id": "research:qf-40-regime-encompass",
+      "title": "REGIME-Encompass",
+      "summary": "Conditional forecast encompassing for regime-dependent signals?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Econometrics & causality",
+      "href": "/research/projects/qf-40-regime-encompass",
+      "tags": [
+        "Quant proposal",
+        "QF-40",
+        "Conditional"
+      ]
+    },
+    {
+      "id": "research:qf-41-tail-proper",
+      "title": "TAIL-Proper",
+      "summary": "Tail emphasis without breaking volatility-score validity?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Quantitative finance",
+      "href": "/research/projects/qf-41-tail-proper",
+      "tags": [
+        "Quant proposal",
+        "QF-41",
+        "Tail"
+      ]
+    },
+    {
+      "id": "research:qf-42-clear-net",
+      "title": "CLEAR-Net",
+      "summary": "Clearing-payment bounds from uncertain interbank networks?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-42-clear-net",
+      "tags": [
+        "Quant proposal",
+        "QF-42",
+        "Clearing-payment"
+      ]
+    },
+    {
+      "id": "research:qf-43-clock-auction",
+      "title": "CLOCK-Auction",
+      "summary": "Call-auction timing under heterogeneous order-arrival rates?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-43-clock-auction",
+      "tags": [
+        "Quant proposal",
+        "QF-43",
+        "Call-auction"
+      ]
+    },
+    {
+      "id": "research:qf-44-indicate-leak",
+      "title": "INDICATE-Leak",
+      "summary": "Information leakage from indicative batch-auction prices?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-44-indicate-leak",
+      "tags": [
+        "Quant proposal",
+        "QF-44",
+        "Information"
+      ]
+    },
+    {
+      "id": "research:qf-45-lever-stability",
+      "title": "LEVER-Stability",
+      "summary": "When leverage feedback crosses a stability threshold?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-45-lever-stability",
+      "tags": [
+        "Quant proposal",
+        "QF-45",
+        "When"
+      ]
+    },
+    {
+      "id": "research:qf-46-delay-disclosure",
+      "title": "DELAY-Disclosure",
+      "summary": "Disclosure delays and the value of public market information?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-46-delay-disclosure",
+      "tags": [
+        "Quant proposal",
+        "QF-46",
+        "Disclosure"
+      ]
+    },
+    {
+      "id": "research:qf-47-margin-cascade",
+      "title": "MARGIN-Cascade",
+      "summary": "Margin escalation as a coupled liquidity shock?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-47-margin-cascade",
+      "tags": [
+        "Quant proposal",
+        "QF-47",
+        "Margin"
+      ]
+    },
+    {
+      "id": "research:qf-48-private-imbalance",
+      "title": "PRIVATE-Imbalance",
+      "summary": "Privacy–price-discovery tradeoffs for auction imbalance release?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/qf-48-private-imbalance",
+      "tags": [
+        "Quant proposal",
+        "QF-48",
+        "Privacy–price-discovery"
+      ]
+    },
+    {
+      "id": "research:bio-immunity",
+      "title": "Bio-Immunity",
+      "summary": "What research scope belongs to the Bio-Immunity record?",
+      "status": "Scope unverified",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/bio-immunity",
+      "tags": [
+        "Recovered research"
+      ]
+    },
+    {
+      "id": "research:algorithmic-irr",
+      "title": "Algorithmic Stabilization of IRR",
+      "summary": "How do macroeconomic and operating assumptions affect modeled commercial-real-estate returns?",
+      "status": "Scope unverified",
+      "collection": "Research & tools",
+      "topic": "Corporate & private markets",
+      "href": "/research/projects/algorithmic-irr",
+      "tags": [
+        "Recovered research"
+      ]
+    },
+    {
+      "id": "research:open-markets-lab",
+      "title": "Open Markets Lab / Challenge 001",
+      "summary": "How can a bounded market-research challenge make its data and comparisons reproducible?",
+      "status": "Proposed",
+      "collection": "Research & tools",
+      "topic": "Markets & financial systems",
+      "href": "/research/projects/open-markets-lab",
+      "tags": [
+        "Recovered research"
+      ]
+    },
+    {
+      "id": "research:fin-ml-cscr",
+      "title": "FIN-ML / CSCR",
+      "summary": "Does the CSCR representation improve cross-sectional financial prediction beyond Ridge?",
+      "status": "Development results",
+      "collection": "Research & tools",
+      "topic": "Machine learning for finance",
+      "href": "/research/projects/fin-ml-cscr",
+      "tags": [
+        "Recovered research"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-01",
+      "title": "Open Finance Evidence Commons",
+      "summary": "Review the merged fixed-holdout evidence component against one authorised point-in-time source; add a dataset-card/availability contract and independent replay.",
+      "status": "open component",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-01",
+      "tags": [
+        "F4A-01",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-02",
+      "title": "Leakage & False-Alpha Audit Suite",
+      "summary": "Challenge the fixed-holdout gate and specify separately reviewed walk-forward, actual-fee, universe/survivorship and hidden-feature audits.",
+      "status": "open component",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-02",
+      "tags": [
+        "F4A-02",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-03",
+      "title": "Frozen-Study Closure & Reproduction Pack",
+      "summary": "Repository-name searches did not locate the frozen DistilBERT-SST2 or Elliptic receipts. Locate the exact canonical repository/file/receipt IDs; preserve the original endpoints or record CANONICAL_EVIDENCE_MISSING rather than reconstructing results.",
+      "status": "canonical evidence required",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-03",
+      "tags": [
+        "F4A-03",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-04",
+      "title": "Preregistration & Public Claims Registry",
+      "summary": "Adopt one versioned protocol/claim schema; backfill only verified canonical studies and require evidence links before release.",
+      "status": "open component",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-04",
+      "tags": [
+        "F4A-04",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-05",
+      "title": "LGWM Systemic-Risk Validation Program",
+      "summary": "The managed LGWM-Hedge-Fund repository is a reserved placeholder. Identify the actual canonical LGWM implementation/protocol or explicitly charter a new bounded systemic-risk study before freezing the validation protocol.",
+      "status": "canonical evidence required",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-05",
+      "tags": [
+        "F4A-05",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-06",
+      "title": "Eigen-Finance Cross-Regime Study",
+      "summary": "The managed EigenFinance repository is a reserved placeholder with no documented results. Locate the prior evidence package or create a successor study/protocol ID; do not claim preservation of unevidenced results.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-06",
+      "tags": [
+        "F4A-06",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-07",
+      "title": "FI-JEPA Financial Representation Benchmark",
+      "summary": "The managed FI-JEPA repository is developed but disagrees with the conservative central registry. A causal-preprocessing fix with planted leakage tests is open in FI-JEPA PR #7; review it, pin the canonical commit, then inventory/replay saved benchmark outputs before any promotion.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-07",
+      "tags": [
+        "F4A-07",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-08",
+      "title": "Financial-ML Reliability Benchmark",
+      "summary": "Choose one empirical task that complements existing trials; freeze information set, shift tests, calibration and primary endpoint.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-08",
+      "tags": [
+        "F4A-08",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-09",
+      "title": "Global Financial Inclusion Atlas",
+      "summary": "Existing Atlas CSV/HTML review data and the official Global Findex 2025 CSV route are located. Bind official bytes to a dataset card, map the eight local indicators to source IDs, reconcile every value/missingness entry, retain a mismatch log, and obtain independent review before release.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-09",
+      "tags": [
+        "F4A-09",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-10",
+      "title": "Household Cost-of-Living Observatory",
+      "summary": "Select comparable official price series and explicit household baskets; record vintages and sensitivity assumptions.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-10",
+      "tags": [
+        "F4A-10",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-11",
+      "title": "Forecast Ledger & Calibration League",
+      "summary": "Freeze the first forecast questions, resolution sources, probability format, timestamp rule and scoring specification before forecasts are submitted.",
+      "status": "canonical evidence required",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-11",
+      "tags": [
+        "F4A-11",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-12",
+      "title": "Public Debt & Social-Spending Explorer",
+      "summary": "Verify comparable fiscal-data coverage and obtain a fiscal-policy reviewer before activation.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-12",
+      "tags": [
+        "F4A-12",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-13",
+      "title": "Global Market Simulation Lab",
+      "summary": "Audit the existing simulator and choose one bounded mechanism; freeze queue/cost assumptions and six stress scenarios.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-13",
+      "tags": [
+        "F4A-13",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-14",
+      "title": "DealRoom Cross-Border Corporate Finance Lab",
+      "summary": "Choose six public cases with accessible filings and define educational valuation/accretion-dilution model boundaries.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-14",
+      "tags": [
+        "F4A-14",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-15",
+      "title": "Capital Graph & Working-Capital Map",
+      "summary": "Choose one bounded sector first and test disclosure completeness before building a graph.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-15",
+      "tags": [
+        "F4A-15",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-16",
+      "title": "Climate & Capital Stress Lab",
+      "summary": "Confirm NGFS/data usage and secure a climate-finance reviewer; define scenario mapping as conditional, not predictive.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-16",
+      "tags": [
+        "F4A-16",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-17",
+      "title": "RemitClear — Remittance Cost Transparency",
+      "summary": "Perform independent quote-math review; obtain permitted dated corridor data and freeze snapshot-date/fee/FX arithmetic tests before approved usability work.",
+      "status": "local prototype",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-17",
+      "tags": [
+        "F4A-17",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-18",
+      "title": "MicroBiz Resilience OS",
+      "summary": "Perform independent formula review and validate synthetic cash-flow, break-even, invoice-aging and shock workflows before approved host testing.",
+      "status": "local prototype",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-18",
+      "tags": [
+        "F4A-18",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-19",
+      "title": "Household Shock & Savings Planner",
+      "summary": "Map user tasks and calculation fixtures while prohibiting personalised product recommendations.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-19",
+      "tags": [
+        "F4A-19",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-20",
+      "title": "ScamSafe Financial Decisions Lab",
+      "summary": "Define a fictional-scenario taxonomy, false-alarm tests and a freshness process for official help resources.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-20",
+      "tags": [
+        "F4A-20",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-21",
+      "title": "Global Financial Capability Commons",
+      "summary": "Send the 12-module English draft through independent educator/local-context review; freeze completion and assessment rules before delivery.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-21",
+      "tags": [
+        "F4A-21",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-22",
+      "title": "Train-the-Trainer Exchange",
+      "summary": "Review the facilitator rubric, then run observed teach-backs only after curriculum approval; count training only after the defined completion gate.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-22",
+      "tags": [
+        "F4A-22",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-23",
+      "title": "What Financial Learning Sticks?",
+      "summary": "Map the closest misconception/retention evidence and freeze one approved research question before recruitment.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-23",
+      "tags": [
+        "F4A-23",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-24",
+      "title": "Offline Money School",
+      "summary": "Identify low-bandwidth/accessibility constraints and select three delivery formats only with delivery-partner review.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-24",
+      "tags": [
+        "F4A-24",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-25",
+      "title": "Women-Led Microbusiness Resilience Circles",
+      "summary": "Validate need and safeguarding with locally led partners before any participant recruitment.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-25",
+      "tags": [
+        "F4A-25",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-26",
+      "title": "Seasonal Livelihood Finance Lab",
+      "summary": "Secure a local/domain partner and co-design two realistic seasonal cash-flow/shock scenarios.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-26",
+      "tags": [
+        "F4A-26",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-27",
+      "title": "Migrant Household Money Toolkit",
+      "summary": "Identify trusted migrant-serving partners and covered remittance corridors; do not collect migration/legal-status data.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-27",
+      "tags": [
+        "F4A-27",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-28",
+      "title": "Gig & Informal Worker Cash-Flow Lab",
+      "summary": "Validate actual irregular-income workflow needs with community partners before participant-facing delivery.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-28",
+      "tags": [
+        "F4A-28",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-29",
+      "title": "Chapter-to-Impact Network",
+      "summary": "Run bounded lead trials against real queued work; verify delivery hosts before marking chapters active.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-29",
+      "tags": [
+        "F4A-29",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-30",
+      "title": "FinanceMeta Research Fellowship",
+      "summary": "Build cohort briefs only from projects that have passed research gates and have reviewer capacity.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-30",
+      "tags": [
+        "F4A-30",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-31",
+      "title": "Open Finance Skills-to-Contribution Exchange",
+      "summary": "Define task quality, time estimates, reviewer responsibilities and accepted-work counting.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-31",
+      "tags": [
+        "F4A-31",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-32",
+      "title": "Regional Financial Needs Assembly",
+      "summary": "Recruit diverse local participants only after host consent; define non-representative sampling and notes policy.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-32",
+      "tags": [
+        "F4A-32",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-33",
+      "title": "Global Partner Contribution Exchange",
+      "summary": "Resolve verified warm threads into bounded project-specific asks; require explicit campaign approval before sending.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-33",
+      "tags": [
+        "F4A-33",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-34",
+      "title": "Reviewer & Mentor Commons",
+      "summary": "Match the first reviewers to specific artifacts and record competence, conflicts, capacity and review deadlines.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-34",
+      "tags": [
+        "F4A-34",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-35",
+      "title": "Data & Infrastructure Access Compact",
+      "summary": "List exact project blockers and existing access before requesting new credits or data.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-35",
+      "tags": [
+        "F4A-35",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-36",
+      "title": "Mission-Linked Resource & Funding Pipeline",
+      "summary": "Verify entity/signatory/eligibility and build project-specific needs/budgets before any application or commitment.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-36",
+      "tags": [
+        "F4A-36",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-37",
+      "title": "AlphaForge World Quant Challenge",
+      "summary": "Freeze one authorised empirical problem, licence, temporal split, submission format, evaluator and reviewer roster before recruitment.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-37",
+      "tags": [
+        "F4A-37",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-38",
+      "title": "FinTech Studio — Global Build Cycle",
+      "summary": "Select three briefs from portfolio projects with documented users/data and freeze functional acceptance tests.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-38",
+      "tags": [
+        "F4A-38",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-39",
+      "title": "Global Economic Policy Case Sprint",
+      "summary": "Identify a real review audience and define four answerable cases with evidence/uncertainty rubric.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-39",
+      "tags": [
+        "F4A-39",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-40",
+      "title": "Global Finance Evidence Forum",
+      "summary": "Keep provisional until at least eight evidence-ready artifacts and confirmed presenters exist.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-40",
+      "tags": [
+        "F4A-40",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-41",
+      "title": "State of Financial Access & Capability Report",
+      "summary": "Freeze methods/outline and keep external statistics separate from Finance4All delivery observations.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Gated",
+      "href": "/projects/f4a-41",
+      "tags": [
+        "F4A-41",
+        "Gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-42",
+      "title": "Reproduction & Negative Results Proceedings",
+      "summary": "Freeze authorship, review-status and correction policy; collect only genuinely closed/reproducible artifacts.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-42",
+      "tags": [
+        "F4A-42",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-43",
+      "title": "Multilingual Financial Data Stories",
+      "summary": "Choose stories only from verified findings/tools and establish human translation/accessibility review.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-43",
+      "tags": [
+        "F4A-43",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-44",
+      "title": "Accessible Finance Design Commons",
+      "summary": "Inventory recurring accessibility needs and reusable components before new component development.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-44",
+      "tags": [
+        "F4A-44",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-45",
+      "title": "Finance4All Mission Control",
+      "summary": "Reconcile this 48-project registry with actual repositories/commitments; name real owners/reviewers and protected hours; run weekly hold/continue/close decisions.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-45",
+      "tags": [
+        "F4A-45",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-46",
+      "title": "Contribution-Based Roles & Succession",
+      "summary": "Define role responsibilities/time expectations and use real queued-task trials rather than title-only recruitment.",
+      "status": "held gate",
+      "collection": "Program portfolio",
+      "topic": "Partner / capacity gated",
+      "href": "/projects/f4a-46",
+      "tags": [
+        "F4A-46",
+        "Partner / capacity gated"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-47",
+      "title": "Trust, Privacy & Platform Release Gate",
+      "summary": "Keep production auth/RLS/migration/account-lifecycle/privacy checks separate from local prototype checks and block unsafe data collection.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-47",
+      "tags": [
+        "F4A-47",
+        "Core"
+      ]
+    },
+    {
+      "id": "portfolio:F4A-48",
+      "title": "Verified Impact & Sustainability Ledger",
+      "summary": "Freeze metric definitions, deduplication, consent, evidence retention and role-based access before recording participant actuals.",
+      "status": "draft review",
+      "collection": "Program portfolio",
+      "topic": "Core",
+      "href": "/projects/f4a-48",
+      "tags": [
+        "F4A-48",
+        "Core"
+      ]
+    }
+  ]
+}

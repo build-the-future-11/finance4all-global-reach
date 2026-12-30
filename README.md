@@ -116,3 +116,11 @@ No standalone portal license is present. The rights holder must select reuse ter
 The October candidate defaults database content to draft, adds an audited administrator review queue and enforces atomic per-account activity budgets. See [control limits, scope and rollout](docs/PUBLICATION_AND_ABUSE_CONTROLS.md). The canonical live database and controlled-account checks remain blocked; Draft PR #162 is not a production release.
 
 Hosted QA includes three browser engines, responsive publication review, read-only public route checks and constrained production-build mobile measurements. Fixtures certify UI behavior only. Use `npm run test:e2e`, `npm run test:performance` after a clean build, and `npm run test:public-qa` for the explicitly pinned public-site revision. Results and traces are retained as workflow artifacts.
+
+## Public project catalog
+
+The December 2026 update links 88 research/tool records and the separate 48-record program portfolio. These 136 entries include related plans and must not be presented as 136 distinct or completed studies. The 49 recovered quantitative proposals remain marked Proposed and not evaluated. Retained development results, software prototypes, archived concepts and unresolved scopes have separate labels.
+
+The public snapshots contain only project names, questions, topics, status and public routes. They exclude private evidence paths, contact information and private repository links. FinanceMeta owns the full briefs; the portal and IYERN display the same public snapshot. Research evidence and independent validation remain separate from website checks.
+
+The explorer supports text search, collection/status filters, reset and progressive loading. Its snapshot is `src/components/project-catalog/public-project-catalog.json`; refresh it from FinanceMeta’s exporter. `VITE_FINANCEMETA_URL` can select a preview origin; its default is the canonical public FinanceMeta site.
