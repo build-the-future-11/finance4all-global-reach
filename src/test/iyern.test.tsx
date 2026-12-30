@@ -48,6 +48,35 @@ describe("IYERN public portal", () => {
     fireEvent.click(screen.getByRole("button", { name: "Clear filters" }));
     expect(screen.getByTestId("location")).toHaveTextContent("?campaign=source#forum");
   });
+  it("keeps literal all as a search term independently of the category sentinel", () => {
+    portal("/iyern/forum?campaign=source&tag=alpha&tag=beta#forum");
+    const search = screen.getByRole("searchbox");
+    const category = screen.getByLabelText("Research category");
+    fireEvent.change(search, { target: { value: "all" } });
+    expect(search).toHaveValue("all");
+    expect(screen.getByTestId("location")).toHaveTextContent("?campaign=source&tag=alpha&tag=beta&q=all#forum");
+    fireEvent.change(category, { target: { value: "policy" } });
+    expect(search).toHaveValue("all");
+    expect(screen.getByTestId("location")).toHaveTextContent("?campaign=source&tag=alpha&tag=beta&q=all&category=policy#forum");
+    fireEvent.change(category, { target: { value: "all" } });
+    expect(search).toHaveValue("all");
+    expect(screen.getByTestId("location")).toHaveTextContent("?campaign=source&tag=alpha&tag=beta&q=all#forum");
+    fireEvent.change(search, { target: { value: "" } });
+    expect(screen.getByTestId("location")).toHaveTextContent("?campaign=source&tag=alpha&tag=beta#forum");
+  });
+  it("composes rapid literal-all and category edits without dropping the term", () => {
+    portal("/iyern/forum?campaign=source#forum");
+    act(() => {
+      fireEvent.change(screen.getByRole("searchbox"), { target: { value: "all" } });
+      fireEvent.change(screen.getByLabelText("Research category"), { target: { value: "policy" } });
+    });
+    expect(screen.getByRole("searchbox")).toHaveValue("all");
+    expect(screen.getByTestId("location")).toHaveTextContent("?campaign=source&q=all&category=policy#forum");
+    fireEvent.click(screen.getByRole("button", { name: "Clear filters" }));
+    expect(screen.getByRole("searchbox")).toHaveValue("");
+    expect(screen.getByLabelText("Research category")).toHaveValue("all");
+    expect(screen.getByTestId("location")).toHaveTextContent("?campaign=source#forum");
+  });
   it("rejects every missing publication permission and unreviewed journal articles", () => {
     for (const flag of ["authorConsent", "rightsCleared", "confidentialityCleared", "moderationApproved", "publicationAuthorized"] as const) expect(isPublicPublication({ ...fixture, release: { ...fixture.release, [flag]: false } })).toBe(false);
     expect(isPublicPublication({ ...fixture, kind: "journal", status: "Reviewed journal article" })).toBe(false);

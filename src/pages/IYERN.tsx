@@ -53,7 +53,7 @@ export default function IYERN() {
   const query = params.get("q") ?? "";
   const journalArticles = publications.filter(p => p.kind === "journal" && isPublicPublication(p));
   const results = filterPublications(publications.filter(p => p.kind === "preprint"), category, query);
-  function updateFilter(key: string, value: string) { updateParams(next => { if (value && value !== "all") next.set(key, value); else next.delete(key); }); }
+  function updateFilter(key: "q" | "category", value: string) { updateParams(next => { if (value && !(key === "category" && value === "all")) next.set(key, value); else next.delete(key); }); }
 
   return <div className="ffa-home iy-portal">
     <a className="ffa-skip" href="#iy-main">Skip to content</a>
